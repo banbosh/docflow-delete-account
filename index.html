@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<title>DocFlow — Smazání účtu / Delete Account</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #666;
+    --accent: #2563eb;
+    --border: #e5e7eb;
+    --card: #f9fafb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f172a;
+      --fg: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #60a5fa;
+      --border: #1e293b;
+      --card: #1e293b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--fg);
+    background: var(--bg);
+    padding: 2rem 1rem;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+  }
+  header h1 {
+    font-size: 2rem;
+    margin: 0 0 0.5rem 0;
+  }
+  header p {
+    color: var(--muted);
+    margin: 0;
+  }
+  .lang-switch {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+  }
+  .lang-switch a {
+    padding: 0.4rem 0.9rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    text-decoration: none;
+    color: var(--fg);
+    font-size: 0.9rem;
+  }
+  .lang-switch a:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+  section h2 {
+    margin-top: 0;
+    font-size: 1.4rem;
+  }
+  ol { padding-left: 1.4rem; }
+  ol li { margin-bottom: 0.6rem; }
+  .contact {
+    text-align: center;
+    padding: 1.5rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .contact a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .contact a:hover { text-decoration: underline; }
+  hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 2.5rem 0;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 2rem;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>DocFlow</h1>
+    <p>Smazání účtu / Delete Account</p>
+  </header>
+
+  <div class="lang-switch">
+    <a href="#cs">Čeština</a>
+    <a href="#en">English</a>
+  </div>
+
+  <section id="cs">
+    <h2>Jak smazat svůj účet</h2>
+    <p>Pokud si přejete smazat svůj DocFlow účet a všechna související data, postupujte podle následujících kroků:</p>
+    <ol>
+      <li>Otevřete aplikaci <strong>DocFlow</strong>.</li>
+      <li>Přejděte do <strong>Nastavení</strong>.</li>
+      <li>Zvolte <strong>Smazat účet</strong>.</li>
+      <li>Potvrďte smazání podle pokynů na obrazovce.</li>
+    </ol>
+    <p>Po potvrzení budou váš účet a osobní údaje trvale odstraněny.</p>
+    <p>Pokud nemáte přístup k aplikaci nebo potřebujete pomoc, napište nám na e-mail níže — žádost vyřídíme ručně.</p>
+  </section>
+
+  <section id="en">
+    <h2>How to delete your account</h2>
+    <p>If you wish to delete your DocFlow account and all associated data, follow these steps:</p>
+    <ol>
+      <li>Open the <strong>DocFlow</strong> app.</li>
+      <li>Go to <strong>Settings</strong>.</li>
+      <li>Select <strong>Delete Account</strong>.</li>
+      <li>Confirm the deletion as instructed on screen.</li>
+    </ol>
+    <p>Once confirmed, your account and personal data will be permanently removed.</p>
+    <p>If you cannot access the app or need help, email us below — we will process your request manually.</p>
+  </section>
+
+  <div class="contact">
+    <p>Kontakt / Contact: <a href="mailto:knobloch.petr@gmail.com">knobloch.petr@gmail.com</a></p>
+  </div>
+
+  <footer>
+    &copy; DocFlow
+  </footer>
+
+</div>
+</body>
+</html>
